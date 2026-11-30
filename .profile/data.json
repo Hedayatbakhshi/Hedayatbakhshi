@@ -1,21 +1,37 @@
 {
- "key": "87ea370b",
- "stars": 1,
- "contributions": 150,
+ "key": "88f2a2b9",
+ "stars": 2,
+ "contributions": 192,
  "repos": 11,
- "followers": 2,
+ "followers": 4,
  "languages": [
   [
    "Java",
    1114127
   ],
   [
-   "QML",
-   5981
+   "TypeScript",
+   684686
   ],
   [
-   "Python",
-   4936
+   "JavaScript",
+   403011
+  ],
+  [
+   "CSS",
+   68060
+  ],
+  [
+   "HTML",
+   20498
+  ],
+  [
+   "Rust",
+   14351
+  ],
+  [
+   "QML",
+   5981
   ]
  ],
  "days": [
@@ -88,18 +104,22 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 19,
     "day": 28,
     "today": false
    }
   ],
   [
    {
-    "c": 11,
+    "c": 36,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -108,11 +128,39 @@
   ]
  ],
  "streak": {
-  "current": 6,
-  "longest": 6
+  "current": 7,
+  "longest": 7
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "Finance-Manager",
+   "url": "https://github.com/Hedayatbakhshi/Finance-Manager",
+   "text": "Track your money with a private, offline Android finance manager: accounts, income/expenses, budgets, recurring payments, savings goals, reports and household expenses. English & Persian, Material 3.",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "mandara",
+   "url": "https://github.com/Hedayatbakhshi/mandara",
+   "text": "GPU Accelerated, Cohesive (Rust + GPUI Based) Linux Shell For Hyprland, Niri & Mango, in less than 100MiB of RAM.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  }
+ ],
  "all": [
+  {
+   "name": "Finance-Manager",
+   "url": "https://github.com/Hedayatbakhshi/Finance-Manager",
+   "text": "Track your money with a private, offline Android finance manager: accounts, income/expenses, budgets, recurring payments, savings goals, reports and household expenses. English & Persian, Material 3.",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
   {
    "name": "Supermarket-Project",
    "url": "https://github.com/Hedayatbakhshi/Supermarket-Project",
@@ -123,12 +171,12 @@
    "topics": []
   },
   {
-   "name": "Finance-Manager",
-   "url": "https://github.com/Hedayatbakhshi/Finance-Manager",
-   "text": "Track your money with a private, offline Android finance manager: accounts, income/expenses, budgets, recurring payments, savings goals, reports and household expenses. English & Persian, Material 3.",
+   "name": "ChessAI",
+   "url": "https://github.com/Hedayatbakhshi/ChessAI",
+   "text": "Offline-first cross-platform chess application powered by Stockfish. Play against AI, analyze positions, review games, evaluate moves, and manage your chess history. Built with TypeScript, Rust, Tauri, and chess.js, with planned support for Linux, Windows, and Android.",
    "fork": false,
    "stars": 0,
-   "language": "Java",
+   "language": "TypeScript",
    "topics": []
   },
   {
@@ -201,15 +249,6 @@
    "fork": false,
    "stars": 0,
    "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "athena-eww",
-   "url": "https://github.com/Hedayatbakhshi/athena-eww",
-   "text": "Elkowars' wacky widget ecosystem for Athena",
-   "fork": true,
-   "stars": 0,
-   "language": "SCSS",
    "topics": []
   }
  ]
