@@ -1,7 +1,7 @@
 {
- "key": "88f2a2b9",
+ "key": "79c55686",
  "stars": 2,
- "contributions": 192,
+ "contributions": 212,
  "repos": 11,
  "followers": 4,
  "languages": [
@@ -11,23 +11,23 @@
   ],
   [
    "TypeScript",
-   684686
+   762601
   ],
   [
    "JavaScript",
-   403011
+   458299
   ],
   [
    "CSS",
-   68060
+   78298
   ],
   [
    "HTML",
-   20498
+   22668
   ],
   [
    "Rust",
-   14351
+   14346
   ],
   [
    "QML",
@@ -116,20 +116,28 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 6,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 2,
     "today": true
    },
-   null,
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 7,
-  "longest": 7
+  "current": 9,
+  "longest": 9
  },
  "pins": [
   {
@@ -149,6 +157,44 @@
    "stars": 0,
    "language": "Rust",
    "topics": []
+  },
+  {
+   "name": "Supermarket-Project",
+   "url": "https://github.com/Hedayatbakhshi/Supermarket-Project",
+   "text": "A basic supermarket project already in development... :)",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "ChessCraftix",
+   "url": "https://github.com/Hedayatbakhshi/ChessCraftix",
+   "text": "Offline-first cross-platform chess application powered by Stockfish. Play against AI, analyze positions, review games, evaluate moves, and manage your chess history. Built with TypeScript, Rust, Tauri, and chess.js, with planned support for Linux, Windows, and Android.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "serpantinum",
+   "url": "https://github.com/ilyamiro/serpantinum",
+   "text": "A shell for wayland compositors",
+   "fork": false,
+   "stars": 7897,
+   "language": "QML",
+   "topics": [
+    "desktop-environment",
+    "hyprland",
+    "niri",
+    "qt",
+    "qt6",
+    "quickshell",
+    "shell",
+    "sway",
+    "wayland",
+    "desktop-shell"
+   ]
   }
  ],
  "all": [
@@ -171,8 +217,8 @@
    "topics": []
   },
   {
-   "name": "ChessAI",
-   "url": "https://github.com/Hedayatbakhshi/ChessAI",
+   "name": "ChessCraftix",
+   "url": "https://github.com/Hedayatbakhshi/ChessCraftix",
    "text": "Offline-first cross-platform chess application powered by Stockfish. Play against AI, analyze positions, review games, evaluate moves, and manage your chess history. Built with TypeScript, Rust, Tauri, and chess.js, with planned support for Linux, Windows, and Android.",
    "fork": false,
    "stars": 0,
