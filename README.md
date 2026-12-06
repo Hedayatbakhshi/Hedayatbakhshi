@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Hedayatbakhshi">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=Open+Source+Developer+%26+CS+Bachelor+in+IS;Building+ChessCraftix+with+TypeScript+%2B+Rust;Arch+Linux+user+%F0%9F%90%A7;Your+future+is+built+by+what+you+do+today." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=Open+Source+Developer+%26+CS+Bachelor+in+IS;Building+ChessCraftix+with+TypeScript+%2B+Rust;Arch+Linux+user+%F0%9F%90%A7;Your+future+is+built+by+what+you+do+today.;Every+expert+was+once+a+beginner.;Consistency+compounds.;Build.+Break.+Learn.+Repeat." alt="Typing intro" />
   </a>
 </p>
 
