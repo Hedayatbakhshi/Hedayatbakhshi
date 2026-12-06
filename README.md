@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hedayatullah%20Bakhshi&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Open%20Source%20Developer%20and%20Linux%20Enthusiast&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hedayatullah Bakhshi" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hedayatullah%20Bakhshi&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Open%20Source%20Developer%20%26%20CS%20Bachelor%20in%20IS&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hedayatullah Bakhshi" />
 
 <p align="center">
   <a href="https://github.com/Hedayatbakhshi">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=Open+Source+Developer+%26+Linux+Enthusiast;Building+ChessCraftix+with+TypeScript+%2B+Rust;Arch+Linux+user+%F0%9F%90%A7;Your+future+is+built+by+what+you+do+today." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=Open+Source+Developer+%26+CS+Bachelor+in+IS;Building+ChessCraftix+with+TypeScript+%2B+Rust;Arch+Linux+user+%F0%9F%90%A7;Your+future+is+built+by+what+you+do+today." alt="Typing intro" />
   </a>
 </p>
 
