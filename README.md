@@ -15,7 +15,8 @@
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,ts,java,tauri,qt,androidstudio,linux,arch,bash,git,idea,gradle,docker&perline=13" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=rust,ts,java,tauri,qt,androidstudio,linux,arch,bash,git,idea,gradle,docker,blender,unity&perline=15" alt="Tech stack" />
+  <img src="zed.svg" width="48" height="48" alt="Zed" />
 </p>
 
 ### 📊 Stats
