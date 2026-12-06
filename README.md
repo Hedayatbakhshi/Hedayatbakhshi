@@ -1,25 +1,21 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Marlon%20Kranz&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Cloud%20Software%20Engineer%20and%20CS%20Master%27s%20Student&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Marlon Kranz" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hedayatullah%20Bakhshi&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Open%20Source%20Developer%20and%20Linux%20Enthusiast&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hedayatullah Bakhshi" />
 
 <p align="center">
-  <a href="https://marlonkranz.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=Cloud+Software+Engineer+%40+Adobe;Building+a+Linux+desktop+shell+in+Go+%2B+QML;Penguin+fan+%F0%9F%90%A7" alt="Typing intro" />
+  <a href="https://github.com/Hedayatbakhshi">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=Open+Source+Developer+%26+Linux+Enthusiast;Building+ChessCraftix+with+TypeScript+%2B+Rust;Arch+Linux+user+%F0%9F%90%A7;Your+future+is+built+by+what+you+do+today." alt="Typing intro" />
   </a>
 </p>
 
 ### 🔭 Currently working on
 
-- **[dux](https://github.com/duxlabs-dev)**: a Wayland desktop shell built with Quickshell and Go ([dux-shell](https://github.com/duxlabs-dev/dux-shell))
-  - [dux-player](https://github.com/Conava/dux-player): standalone music player for the shell
-  - [dux-plugins](https://github.com/Conava/dux-plugins): plugins for the shell
-  - [dux-cast](https://github.com/Conava/dux-cast): cast helper for dux-player and the cast plugin
-- **[BPMNscript](https://github.com/BPMNscript/bpmnscript)**: write executable business processes as text and compile them to BPMN 2.0
-- **[claude-devline](https://github.com/Conava/claude-devline)**: a development-lifecycle plugin for Claude Code
-- **[marlonkranz.com](https://marlonkranz.com)**: my portfolio (Next.js)
+- **[ChessCraftix](https://github.com/Hedayatbakhshi/ChessCraftix)**: an offline-first cross-platform chess app powered by Stockfish, built with TypeScript, Rust, Tauri and chess.js
+- **[Finance-Manager](https://github.com/Hedayatbakhshi/Finance-Manager)**: a private, offline Android finance manager with Material 3 and English/Persian support
+- **[dms-aurora-clock](https://github.com/Hedayatbakhshi/dms-aurora-clock)**: a clock widget for DankMaterialShell, written in QML
 
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,java,spring,ts,react,nextjs,py,bash,linux,arch,docker,git,idea&perline=13" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=rust,ts,java,tauri,qt,androidstudio,linux,arch,bash,git,idea,gradle,docker&perline=13" alt="Tech stack" />
 </p>
 
 ### 📊 Stats
@@ -29,8 +25,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Conava/Conava/output/snake-dark.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Conava/Conava/output/snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hedayatbakhshi/Hedayatbakhshi/output/snake-dark.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Hedayatbakhshi/Hedayatbakhshi/output/snake.svg" width="100%" />
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="" />
